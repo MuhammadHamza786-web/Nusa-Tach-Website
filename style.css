@@ -1,0 +1,869 @@
+:root {
+    --Natural-d-gry: #2D2D2D;
+    --White-color: #F8F9FF;
+    --Primary-Lilac: #AC6CFF;
+    --Primary-Indigo-light: #2F1C48;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    justify-content: space-between;
+    padding: 26px 70px;
+    background-color: var(--Natural-d-gry);
+}
+
+header .logo {
+    width: 120px;
+    height: 30px;
+}
+
+header nav {
+
+    display: flex;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+header nav ul li a {
+    color: var(--White-color);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 150%;
+}
+
+header nav ul li a:hover {
+    color: var(--Primary-Lilac);
+}
+
+.headerbtn {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+header .signbtn a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 150%;
+    color: var(--Primary-Lilac);
+}
+
+header .signbtn a:hover {
+    color: var(--White-color);
+}
+
+header .signupbtn button {
+    color: var(--White-color);
+    background-color: var(--Primary-Lilac);
+    padding: 12px 20px;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 150%;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    transition: all 0.4s ease-in-out;
+    border: 1px solid var(--Primary-Lilac);
+}
+
+header .signupbtn button:hover {
+    color: var(--Primary-Lilac);
+    background-color: var(--White-color);
+}
+
+.herosection {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    background-color: var(--Natural-d-gry);
+    align-items: center;
+    margin-top: 104px;
+}
+
+.herosection .herobaner {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 44px 70px;
+    position: relative;
+
+}
+
+.herosection .herobaner .digitalmarketing .digitalheading {
+    position: relative;
+}
+
+.herosection .herobaner .digitalmarketing .digitalheading .starimage img {
+    height: 35px;
+    width: 35px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+
+}
+
+.herosection .herobaner .digitalmarketing h1 {
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 130%;
+    letter-spacing: -2.5%;
+    color: var(--White-color);
+}
+
+.herosection .herobaner .digitalmarketing .digitalheading h1 span {
+    color: var(--Primary-Lilac);
+}
+
+.herosection .herobaner .digitalmarketing p {
+    font-size: 20px;
+    padding-top: 20px;
+    line-height: 150%;
+    color: var(--White-color);
+
+}
+
+.herosection .herobaner .digitalmarketing .pinkcircleimage img {
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    top: 550px;
+    left: 600px;
+
+}
+
+.herosection .herobaner .digitalmarketing .herobtn {
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+    gap: 20px;
+}
+
+.herosection .herobaner .digitalmarketing .herobtn .startnow button {
+    color: var(--White-color);
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font: 16px;
+    font-weight: 600;
+    line-height: 150%;
+    padding: 25px 50px;
+    cursor: pointer;
+    background-color: var(--Primary-Lilac);
+    transition: all 0.4s ease-in-out;
+    border: 1px solid var(--Primary-Lilac);
+}
+
+.herosection .herobaner .digitalmarketing .herobtn .startnow button:hover {
+    background-color: var(--White-color);
+    color: var(--Primary-Lilac);
+}
+
+.herosection .herobaner .digitalmarketing .herobtn .watchdemo button {
+    display: flex;
+    align-items: center;
+    color: var(--Primary-Lilac);
+    border-radius: 20px;
+    font: 16px;
+    font-weight: 600;
+    line-height: 150%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 23px 50px;
+    background-color: var(--White-color);
+    transition: all 0.4s ease-in-out;
+}
+
+.herosection .herobaner .digitalmarketing .circleimage img {
+    position: absolute;
+    top: 60px;
+    left: 30px;
+    height: 20px;
+    width: 20px;
+}
+
+.herosection .herobaner .digitalmarketing .orangecircleimage img {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    right: 110px;
+    top: 80px;
+
+}
+
+.herosection .herobaner .digitalmarketing .herobtn .watchdemo button:hover {
+    color: var(--White-color);
+    background-color: var(--Primary-Lilac);
+}
+
+.herosection .herobaner .digitalmarketing .herobtn .watchdemo button span img {
+    color: var(--Primary-Lilac);
+    width: 20px;
+    height: 20px;
+}
+
+.herosection .herobaner .heroimage {
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.herosection .herobaner .heroimage .image img {
+    width: 600px;
+    height: 557px;
+}
+
+.herosection .herobaner .heroimage .stamp img {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: 16px;
+
+}
+
+.companies {
+    background-color: var(--Primary-Lilac);
+}
+
+.companies .company-logosection {
+
+
+    padding: 35px 60px;
+}
+
+.companies .company-logosection .company-heading {
+    display: flex;
+    justify-content: center;
+}
+
+.companies .company-logosection .company-heading h2 {
+    color: var(--White-color);
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 130%;
+}
+
+.companies .company-logosection .different-logo {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 60px;
+
+}
+
+.companies .company-logosection .different-logo .company-logo img {
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+}
+
+.main-cardsection {
+    padding: 60px 70px;
+    background-color: var(--Primary-Indigo-light);
+}
+
+.main-cardsection .service {
+    text-align: center;
+    padding-top: 100px;
+}
+
+.main-cardsection .service h2 {
+    color: var(--White-color);
+    font-weight: 600;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: -1%;
+
+}
+
+.main-cardsection .service p {
+    color: var(--White-color);
+    font-weight: 500;
+    padding-top: 20px;
+    font-size: 20px;
+    line-height: 150%;
+
+}
+
+.main-cardsection .cardsection {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 60px;
+    gap: 20px;
+}
+
+.main-cardsection .cardsection .card {
+    border-radius: 20px;
+    cursor: pointer;
+    height: 280px;
+    width: 310px;
+    border: 2px solid var(--Primary-Lilac);
+    background-color: var(--Primary-Lilac);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s ease-in-out;
+}
+
+.main-cardsection .cardsection .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 5px 5px 5px var(--Primary-Lilac);
+}
+
+.main-cardsection .cardsection .card .cardicon1 img {
+    width: 90px;
+    height: 90px;
+    color: var(--White-color);
+}
+
+.main-cardsection .cardsection .card .cardicon2 img {
+    height: 90px;
+    width: 90px;
+    color: var(--White-color);
+}
+
+.main-cardsection .cardsection .card .cardicon3 img {
+    height: 90px;
+    width: 90px;
+    color: var(--White-color);
+}
+
+.main-cardsection .cardsection .card .cardicon4 img {
+    height: 90px;
+    width: 90px;
+    color: var(--White-color);
+}
+
+.main-cardsection .cardsection .card .cardtext {
+    color: var(--White-color);
+    font-weight: 600;
+    padding-top: 56px;
+    font-size: 25px;
+    line-height: 140%;
+
+}
+
+.gallerysection {
+
+    background-color: var(--Natural-d-gry);
+}
+
+.gallerysection .gallery-section-heading {
+    padding: 80px 70px;
+
+}
+
+.gallerysection .gallery-section-heading h1 span {
+    color: var(--White-color);
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 130%;
+    letter-spacing: -2%;
+}
+
+.gallerysection .gallery-section-heading h1 img {
+    color: var(--White-color);
+    border: 4px solid var(--White-color);
+}
+
+.gallerysection .gallerycontant {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 70px;
+}
+
+.gallerysection .gallerycontant .galleryimage img {
+    width: 550px;
+    height: 500px;
+
+}
+
+.gallerysection .gallerycontant .gallerytext .galleryheading h2 {
+    color: var(--White-color);
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 130%;
+    letter-spacing: -2%;
+}
+
+.gallerysection .gallerycontant .gallerytext .gallerypara p {
+    color: var(--White-color);
+    padding-top: 30px;
+    font-size: 25px;
+    line-height: 140%;
+
+}
+
+.gallerysection .gallerycontant .gallerytext .gallerybtn button {
+    color: var(--White-color);
+    background-color: var(--Primary-Lilac);
+    font-weight: 600;
+    margin-top: 30px;
+    padding: 25px 50px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 150%;
+    transition: all 0.4s ease-in-out;
+    border: 1px solid var(--Primary-Lilac);
+}
+
+.gallerysection .gallerycontant .gallerytext .gallerybtn button:hover {
+    color: var(--Primary-Lilac);
+    background-color: var(--White-color);
+}
+
+.gallery-middle-section {
+    background-color: var(--Natural-d-gry);
+}
+
+.gallery-middle-section .gallery-middle-contant {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 70px;
+}
+
+.gallery-middle-section .gallery-middle-contant .gallery-middle-text .gallery-middle-heading h2 {
+    color: var(--White-color);
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 130%;
+    letter-spacing: -2%;
+}
+
+.gallery-middle-section .gallery-middle-contant .gallery-middle-text .gallery-middle-para p {
+    color: var(--White-color);
+    padding-top: 30px;
+    font-size: 25px;
+    line-height: 140%;
+}
+
+.gallery-middle-section .gallery-middle-contant .gallery-middle-text .gallery-middle-btn button {
+    color: var(--White-color);
+    background-color: var(--Primary-Lilac);
+    font-weight: 600;
+    margin-top: 30px;
+    padding: 25px 50px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 150%;
+    transition: all 0.4s ease-in-out;
+    border: 1px solid var(--Primary-Lilac);
+}
+
+.gallery-middle-section .gallery-middle-contant .gallery-middle-text .gallery-middle-btn button:hover {
+    color: var(--Primary-Lilac);
+    background-color: var(--White-color);
+}
+
+.gallery-middle-section .gallery-middle-contant .gallery-middle-image img {
+    width: 550px;
+    height: 500px;
+}
+
+.dashboard-section {
+    background-color: var(--Primary-Indigo-light);
+}
+
+.dashboard-section .dashboard {
+    padding-top: 70px;
+}
+
+.dashboard-section .dashboard .dashboard-heading {
+    color: var(--White-color);
+    font-weight: 600;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: -1%;
+    display: flex;
+    justify-content: center;
+}
+
+.dashboard-section .dashboard .feedback {
+    padding-top: 70px;
+}
+
+.dashboard-section .dashboard .feedback .dashboard-icons {
+    display: flex;
+    justify-content: space-around;
+}
+
+.dashboard-section .dashboard .feedback .dashboard-icons .dashboard-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.dashboard-section .dashboard .feedback .dashboard-icons .dashboard-icon img {
+    width: 100px;
+    height: 100px;
+}
+
+.dashboard-section .dashboard .feedback .dashboard-icons .dashboard-icon h5 {
+    color: var(--White-color);
+    font-weight: 600;
+    padding-top: 15px;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: -1%;
+}
+
+.dashboard-section .dashboard .feedback .dashboard-icons .dashboard-icon p {
+    color: var(--White-color);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+
+}
+
+.profilesection {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--Natural-d-gry);
+}
+
+.profilesection .aboutheading {
+    color: var(--White-color);
+    font-weight: 700;
+    padding-top: 100px;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: -1%;
+}
+
+.profilesection .profilecontant {
+    width: 650px;
+    height: 350px;
+    margin: 50px 0px;
+    border: 1px solid var(--Primary-Lilac);
+    border-radius: 30px;
+    background-color: var(--Primary-Lilac);
+}
+
+.profilesection .profilecontant .profilephoto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+}
+
+.profilesection .profilecontant .profilephoto img {
+    width: 80px;
+    height: 80px;
+}
+
+.profilesection .profilecontant .profilename {
+    padding-top: 20px;
+    color: var(--White-color);
+}
+
+.profilesection .profilecontant .profileheading {
+    padding-top: 20px;
+    color: var(--White-color);
+}
+
+.profilesection .profilecontant .nusamassage {
+    text-align: center;
+    padding-top: 40px;
+    line-height: 150%;
+    color: var(--White-color);
+
+}
+
+.mainpricingsection {
+    background-color: var(--Primary-Lilac);
+}
+
+.mainpricingsection .pricingsection .pricingcontant {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.mainpricingsection .pricingsection .pricingcontant .pricingheading {
+    color: var(--White-color);
+    font-weight: 600;
+    font-size: 35px;
+    padding-top: 50px;
+    list-style: none;
+    line-height: 130%;
+    letter-spacing: -1%;
+}
+
+.mainpricingsection .pricingsection .pricingcontant .pricingtext {
+    color: var(--White-color);
+    font-size: 20px;
+    padding-top: 20px;
+    line-height: 150%;
+}
+
+.mainpricingsection .pricingsection .pricingcard {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px 0px;
+}
+
+.mainpricingsection .pricingsection .pricingcard .pricing-card-contant {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    justify-content: center;
+    text-align: center;
+    width: 310px;
+    height: 400px;
+    border-radius: 30px;
+    transition: all 0.4s ease-in-out;
+    gap: 20px;
+    border: 1px solid var(--Primary-Indigo-light);
+    background-color: var(--Primary-Indigo-light);
+}
+
+.mainpricingsection .pricingsection .pricingcard .pricing-card-contant:hover {
+
+    transform: translateY(-15px);
+    box-shadow: 5px 5px 5px var(--Primary-Indigo-light);
+}
+
+.mainpricingsection .pricingsection .pricingcard .pricing-card-contant .pricing-card-heading {
+    color: var(--White-color);
+    font-weight: 600;
+    align-items: center;
+    font-size: 25px;
+    line-height: 140%;
+
+}
+
+.mainpricingsection .pricingsection .pricingcard .pricing-card-contant .pricing-card-rate {
+    color: var(--Primary-Lilac);
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 130%;
+    letter-spacing: -2%;
+}
+
+.mainpricingsection .pricingsection .pricingcard .pricing-card-contant .pricing-card-discription p {
+    color: var(--White-color);
+    font-size: 16px;
+    line-height: 150%;
+
+}
+
+.mainpricingsection .pricingsection .pricingcard .pricing-card-contant .pricing-card-btn button {
+    color: var(--White-color);
+    background-color: var(--Primary-Lilac);
+    border: none;
+    padding: 12px 20px;
+    font-weight: 600;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-top: 20px;
+    line-height: 150%;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.4 ease-in-out;
+    border: 1px solid var(--Primary-Lilac);
+}
+
+.mainpricingsection .pricingsection .pricingcard .pricing-card-contant .pricing-card-btn button:hover {
+    color: var(--Primary-Lilac);
+    background-color: var(--White-color);
+}
+
+.banersection {
+    background-color: var(--Primary-Indigo-light);
+}
+
+.banersection .banercontant {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 70px;
+}
+
+.banersection .banercontant .banertext h2 {
+    color: var(--White-color);
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 130%;
+    letter-spacing: -2%;
+}
+
+.banersection .banercontant .banertext p {
+    color: var(--White-color);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    padding-top: 50px;
+}
+
+.banersection .banercontant .startnowbtn button {
+    color: var(--White-color);
+    border: none;
+    outline: none;
+    padding: 25px 50px;
+    font-size: 16px;
+    font-size: 600;
+    line-height: 150%;
+    background-color: var(--Primary-Lilac);
+    border-radius: 20px;
+    transition: all 0.4s ease-in-out;
+    border: 1px solid var(--Primary-Lilac);
+}
+
+.banersection .banercontant .startnowbtn button:hover {
+    color: var(--Primary-Lilac);
+    background-color: var(--White-color);
+}
+
+.footermainsection {
+    background-color: var(--Natural-d-gry)
+}
+
+.footermainsection .footerSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 70px;
+}
+
+.footermainsection .footerSection .footerlogosection .footerlogo img {
+    width: 235px;
+    height: 70px;
+}
+
+.footermainsection .footerSection .footerlogosection .footerpara p {
+    padding-top: 40px;
+    line-height: 150%;
+    color: var(--White-color);
+}
+
+.footermainsection .footerSection .ourservice {
+    line-height: 300%;
+}
+
+.footermainsection .footerSection .ourservice h1 {
+    color: var(--Primary-Lilac);
+    font-weight: 600;
+    font-size: 25px;
+    cursor: pointer;
+    line-height: 150%;
+}
+
+.footermainsection .footerSection .ourservice h1:hover {
+    color: var(--White-color);
+}
+
+.footermainsection .footerSection .ourservice h6 {
+    color: var(--White-color);
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.footermainsection .footerSection .explore {
+    line-height: 300%;
+}
+
+.footermainsection .footerSection .explore h1 {
+    color: var(--Primary-Lilac);
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 25px;
+    line-height: 150%;
+}
+
+.footermainsection .footerSection .explore h1:hover {
+    color: var(--White-color);
+}
+
+.footermainsection .footerSection .explore h6 {
+    color: var(--White-color);
+    font-weight: 600;
+    font-size: 16px;
+
+}
+
+.footermainsection .footerSection .contactus {
+    line-height: 300%;
+}
+
+.footermainsection .footerSection .contactus h1 {
+    color: var(--Primary-Lilac);
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 25px;
+    line-height: 150%;
+}
+
+.footermainsection .footerSection .contactus h1:hover {
+    color: var(--White-color);
+}
+
+.footermainsection .footerSection .contactus h6 {
+    color: var(--White-color);
+    font-weight: 600;
+    font-size: 16px;
+
+}
+
+.footermainsection .footerSection .contactus .footerimg {
+    height: 40px;
+    width: 40px;
+    gap: 15px;
+    cursor: pointer;
+    display: flex;
+}
+
+.footercopyright {
+    background-color: var(--Natural-d-gry);
+}
+
+.footercopyright .nusa-year {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 70px;
+}
+
+.footercopyright .nusa-year .year {
+    color: var(--White-color);
+}
+
+.footercopyright .nusa-year .term {
+    color: var(--White-color);
+}
